@@ -1,16 +1,27 @@
--👀 I’m interested in web development and constantly exploring new technologies.
+# Hi, I'm Haythem Dhifallah 👋
 
--🌱 I’m currently learning everything related to web development, including front-end and back-end skills.
+💻 Full-Stack Developer with experience building web applications using React, Next.js, Node.js, PHP, SQL, and modern web technologies.
 
--💞️ I’m looking to collaborate on open-source projects or web development challenges.
+🛠️ Passionate about IT Support, hardware troubleshooting, fixing technical issues, and helping users solve system problems.
 
--📫 You can reach me via email or social media (include contact details).
+🌐 Strong interest in Networking (CCNA fundamentals, Cisco Packet Tracer, TCP/IP troubleshooting).
 
--😄 Pronouns: (Feel free to share your pronouns if you'd like!)
+🔐 Exploring Cybersecurity tools and concepts using Kali Linux, Nmap, Wireshark, Hashcat, and Wifite.
 
--⚡ Fun fact: I love exploring new frameworks and staying updated with the latest in tech!
+⚙️ Interested in automation with n8n and building efficient digital workflows.
 
-<!---
-haythem-dh-hub/haythem-dh-hub is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+📈 Experience working with clients, building portfolio websites, e-commerce projects, and managing small digital projects.
+
+🚀 Projects:
+- College Chat App  
+- CRUD Management System  
+- E-commerce Website  
+- AI Photo Generation App  
+- React Native Subscription Management App  
+- Pacman Game  
+
+📫 Reach me:
+Email: haythem.dhfallah9@gmail.com  
+LinkedIn: linkedin.com/in/haythem-dhifallah-330716325/
+
+⚡ Always building, solving problems, and learning through real projects.
